@@ -6,9 +6,9 @@ Request Parameters should be in underscore.
 File Names should in underscore. For CodeIgniter Class File, the first letter should be capitalized (This is based on CI3 Standard).
 ## Function
 Functions are written in camel case. Complex and general purpose functions should be commented. Use the commenting format in netbeans(see sample below).
-       /**
-              * Load a Page Component to the Document.
-         * @param {string} component The name of the component to be loaded
+	/**
+    * Load a Page Component to the Document.
+    * @param {string} component The name of the component to be loaded
          * @param {function} callBack The function called after the component is loaded. This is where the purpose of loading a component being place
          * @returns {none}
          */
