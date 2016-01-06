@@ -8,7 +8,7 @@ Lots of waste are being disposed every day. In order to minimize this dilemma, t
     * File Names
     * Function
     * JavaScript Object
-
+    * HTML Attribute
 * Modules
     * Waste Map
     * Information Page
